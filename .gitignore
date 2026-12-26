@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Local data: never commit real customer records
+*.db
+*.sqlite3
+*.xlsx
